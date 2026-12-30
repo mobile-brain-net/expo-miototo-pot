@@ -45,7 +45,7 @@ export function PotNavigator() {
         <Stack.Screen
           name="PotRow"
           component={PotRowScreen}
-          options={{ title: 'Miototo pot row' }}
+          options={{ title: 'Miototo' }}
         />
         <Stack.Screen name="PotList" component={PotListScreen} options={{ title: 'Pots' }} />
         <Stack.Screen name="OnePlant" component={OnePlantScreen} options={{ title: 'One plant' }} />
